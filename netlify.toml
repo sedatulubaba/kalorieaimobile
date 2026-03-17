@@ -4,5 +4,11 @@
 [functions]
   node_bundler = "esbuild"
 
+# Development ortamı ayarları
 [context.production.environment]
   NODE_VERSION = "18"
+
+# Environment variables yerel geliştirme için
+# Gerçek deployment için Netlify dashboard'ta ayarla
+[env]
+  CLAUDE_API_KEY = "YOUR_CLAUDE_API_KEY_HERE"

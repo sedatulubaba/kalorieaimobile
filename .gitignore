@@ -1,1 +1,13 @@
 config.js
+.env
+.env.local
+.env.*.local
+node_modules/
+dist/
+build/
+.DS_Store
+.expo/
+.expo-shared/
+
+# Local Netlify folder
+.netlify
